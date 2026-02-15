@@ -1,0 +1,42 @@
+.cantenir{
+    width: 900px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+.blue{
+    width: 900px;
+    height: 160px;
+    background-color: #0099B5;
+}
+
+.red{
+    width: 900px;
+    height: 10px;
+    background-color: red;
+}
+
+.white{
+    width: 900px;
+    height: 160px;
+    background-color: white;
+}
+
+.green{
+    width: 900px;
+    height: 160px;
+    background-color: green;
+}
+
+.moon{
+    width: 140px;
+    height: 140px;
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+.star{adfen
+    width: 160px;
+    height: 130px;
+    padding-right: 50px;
+}
